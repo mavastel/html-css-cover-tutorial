@@ -1,0 +1,14 @@
+{
+  "name": "day-01-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A responsive portfolio learning project built with HTML, CSS and Sass.",
+  "scripts": {
+    "sass:build": "sass scss/style.scss css/style.css --style=expanded",
+    "sass:watch": "sass --watch --poll scss/style.scss:css/style.css --style=expanded",
+    "build": "npm run sass:build"
+  },
+  "devDependencies": {
+    "sass": "^1.83.0"
+  }
+}

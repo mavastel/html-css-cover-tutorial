@@ -1,0 +1,15 @@
+// @use ile modülleri yükleyip tek ana giriş dosyasında birleştiriyoruz.
+@use 'variables' as *;
+@use 'mixins' as *;
+@use 'functions' as *;
+@use 'navbar';
+@use 'components';
+@use 'responsive';
+
+// Sass @extend seçicileri paylaşır; bu yardımcı sınıf bileşen kartı stilini alır.
+.learning-panel { @extend .skill-card; }
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 85px; }
+body { margin: 0; color: $text; background: $ink; font-family: $font-body; -webkit-font-smoothing: antialiased; }
+::selection { color: $ink; background: $purple-bright; }

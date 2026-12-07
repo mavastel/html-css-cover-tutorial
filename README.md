@@ -32,7 +32,7 @@ Keep Sass compiling while you edit:
 npm run sass:watch
 ```
 
-The source files live in `scss/`; `css/style.css` is included so the page works immediately. In this restricted environment the Sass compiler could not be downloaded, so that CSS is a hand-authored browser-ready fallback based on the SCSS design. After `npm install` succeeds, run `npm run sass:build` to replace it with Sass output. Edit the `scss/` files for source changes.
+The source files live in `scss/`; `css/style.css` is generated from them with `npm run sass:build`. Edit the SCSS files, then rebuild the stylesheet. Avoid editing `css/style.css` directly because the next build replaces it.
 
 ## Technologies
 
@@ -53,4 +53,4 @@ git add .
 git commit -m "Build day 01 portfolio learning project"
 ```
 
-`git init` creates a local repository, `git status` shows changed files, `git add .` stages them, and `git commit` saves a local snapshot. To publish to GitHub, create a remote repository, then add its URL with `git remote add origin <repository-url>` and push with `git push -u origin main`. Review the files and remote destination before publishing; this project has not been uploaded.
+`git init` creates a local repository, `git status` shows changed files, `git add .` stages them, and `git commit` saves a local snapshot. To publish to GitHub, add a repository where you have write access with `git remote add origin <repository-url>`, then push with `git push -u origin main`. Check the files and destination repository before pushing.

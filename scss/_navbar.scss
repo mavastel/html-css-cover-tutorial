@@ -1,0 +1,14 @@
+@use 'variables' as *;
+
+.site-header {
+  position: sticky; top: 0; z-index: 20;
+  background: rgba($ink, .88); backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(255,255,255,.045);
+}
+.navbar { min-height: 78px; display: flex; align-items: center; justify-content: space-between; }
+.brand { display: inline-flex; align-items: center; gap: 11px; color: $text; text-decoration: none; }
+.brand__mark { font-size: 1.7rem; font-weight: 800; letter-spacing: -.1em; color: $text; span { color: $purple; } }
+.brand__name { font-size: .82rem; font-weight: 700; letter-spacing: -.02em; }
+.nav-links { display: flex; align-items: center; gap: 36px; margin: 0; padding: 0; list-style: none; a { color: $muted; font-size: .78rem; text-decoration: none; transition: color .2s ease; &:hover { color: $text; } } }
+.nav-links .nav-links__contact { color: $text; border: 1px solid $line; padding: 11px 16px; border-radius: 999px; span { color: $purple; padding-left: 5px; } &:hover { border-color: $purple; } }
+.nav-toggle { display: none; }

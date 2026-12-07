@@ -1,0 +1,14 @@
+@use 'variables' as *;
+
+// Fonksiyon, verilen sayıya göre okunaklı bir mor tonu seçer.
+@function accent-for($level) {
+  @if $level >= 3 { @return $purple-bright; }
+  @else { @return $purple; }
+}
+
+// @while döngüsü sayaç koşulu doğru olduğu sürece devam eder.
+$step: 1;
+@while $step <= 3 {
+  .u-space-#{$step} { margin-top: $step * 0.5rem; }
+  $step: $step + 1;
+}
